@@ -2,65 +2,65 @@
   {
     "id": "bitcoin",
     "symbol": "btc",
-    "price": 47538,
+    "price": 47826,
     "rank": 1,
-    "pct24": -1.80794,
-    "pct7": -15.1617,
-    "pct30": -36.363
+    "pct24": -1.51165,
+    "pct7": -14.4858,
+    "pct30": -36.0068
   },
   {
     "id": "ethereum",
     "symbol": "eth",
-    "price": 1454.6,
+    "price": 1465.15,
     "rank": 2,
-    "pct24": 0.85477,
-    "pct7": -7.8372,
-    "pct30": -31.3394
+    "pct24": 1.39435,
+    "pct7": -6.8184,
+    "pct30": -30.9528
   },
   {
     "id": "tether",
     "symbol": "usdt",
-    "price": 0.999701,
+    "price": 0.999686,
     "rank": 3,
-    "pct24": 0.00986,
-    "pct7": 0.1154,
-    "pct30": 0.0587
+    "pct24": 0.00889,
+    "pct7": 0.1212,
+    "pct30": 0.0656
   },
   {
     "id": "usd-coin",
     "symbol": "usdc",
-    "price": 0.999813,
+    "price": 0.999807,
     "rank": 4,
-    "pct24": 0.0037,
-    "pct7": 0.0682,
-    "pct30": 0.0233
+    "pct24": 0.00371,
+    "pct7": 0.0749,
+    "pct30": 0.0304
   },
   {
     "id": "binancecoin",
     "symbol": "bnb",
-    "price": 443.35,
+    "price": 444.84,
     "rank": 5,
-    "pct24": -1.24463,
-    "pct7": -17.255,
-    "pct30": -35.8298
+    "pct24": -1.05446,
+    "pct7": -16.9551,
+    "pct30": -35.6815
   },
   {
     "id": "ripple",
     "symbol": "xrp",
-    "price": 0.797612,
+    "price": 0.798137,
     "rank": 6,
-    "pct24": -0.19325,
-    "pct7": -11.1438,
-    "pct30": -27.1638
+    "pct24": -0.27906,
+    "pct7": -11.0528,
+    "pct30": -26.3591
   },
   {
     "id": "solana",
     "symbol": "sol",
-    "price": 59.59,
+    "price": 59.67,
     "rank": 7,
-    "pct24": -1.50583,
-    "pct7": -11.0005,
-    "pct30": -30.7138
+    "pct24": -1.32683,
+    "pct7": -10.8178,
+    "pct30": -30.482
   },
   {
     "id": "figure-heloc",
@@ -74,236 +74,236 @@
   {
     "id": "tron",
     "symbol": "trx",
-    "price": 0.270774,
+    "price": 0.270998,
     "rank": 9,
-    "pct24": 0.38416,
-    "pct7": -6.2378,
-    "pct30": -15.0082
+    "pct24": 0.27412,
+    "pct7": -6.0614,
+    "pct30": -15.0941
   },
   {
     "id": "hyperliquid",
     "symbol": "hype",
-    "price": 62.55,
+    "price": 62.57,
     "rank": 10,
-    "pct24": 3.12763,
-    "pct7": 1.9454,
-    "pct30": -16.0524
+    "pct24": 2.58355,
+    "pct7": 1.6599,
+    "pct30": -16.3162
   },
   {
     "id": "zcash",
     "symbol": "zec",
-    "price": 788.92,
+    "price": 784.7,
     "rank": 11,
-    "pct24": 3.56355,
-    "pct7": 9.6316,
-    "pct30": -31.4321
+    "pct24": 2.2013,
+    "pct7": 8.6345,
+    "pct30": -31.7932
   },
   {
     "id": "leo-token",
     "symbol": "leo",
     "price": 9.11,
     "rank": 12,
-    "pct24": 0.03763,
-    "pct7": -2.3331,
-    "pct30": -2.5437
+    "pct24": 0.08418,
+    "pct7": -2.4717,
+    "pct30": -2.5871
   },
   {
     "id": "dogecoin",
     "symbol": "doge",
-    "price": 0.04801151,
+    "price": 0.04800056,
     "rank": 13,
-    "pct24": -1.46767,
-    "pct7": -13.5487,
-    "pct30": -31.374
+    "pct24": -1.73544,
+    "pct7": -14.0148,
+    "pct30": -31.1986
   },
   {
     "id": "usds",
     "symbol": "usds",
-    "price": 1.0,
+    "price": 0.99997,
     "rank": 14,
-    "pct24": -0.012,
-    "pct7": 0.01,
-    "pct30": -0.0049
+    "pct24": -0.00473,
+    "pct7": 0.0179,
+    "pct30": -0.0057
   },
   {
     "id": "monero",
     "symbol": "xmr",
-    "price": 345.22,
+    "price": 344.3,
     "rank": 15,
-    "pct24": -0.68775,
-    "pct7": -3.7179,
-    "pct30": -38.9602
+    "pct24": -2.73845,
+    "pct7": -3.8768,
+    "pct30": -38.9959
   },
   {
     "id": "whitebit",
     "symbol": "wbt",
-    "price": 49.13,
+    "price": 49.45,
     "rank": 16,
-    "pct24": -1.71698,
-    "pct7": -14.1532,
-    "pct30": -31.7346
+    "pct24": -1.39958,
+    "pct7": -13.4556,
+    "pct30": -31.3586
   },
   {
     "id": "chainlink",
     "symbol": "link",
-    "price": 7.35,
+    "price": 7.33,
     "rank": 17,
-    "pct24": 0.97954,
-    "pct7": -14.1499,
-    "pct30": -30.8481
+    "pct24": 0.22032,
+    "pct7": -14.3014,
+    "pct30": -30.9259
   },
   {
     "id": "cardano",
     "symbol": "ada",
-    "price": 0.129004,
+    "price": 0.129229,
     "rank": 18,
-    "pct24": 0.23341,
-    "pct7": -7.8378,
-    "pct30": -27.9596
+    "pct24": 0.39677,
+    "pct7": -8.6704,
+    "pct30": -27.9804
   },
   {
     "id": "ethena-usde",
     "symbol": "usde",
-    "price": 0.999618,
+    "price": 0.999606,
     "rank": 19,
-    "pct24": -0.02031,
-    "pct7": 0.0907,
-    "pct30": 0.074
+    "pct24": -0.00641,
+    "pct7": 0.092,
+    "pct30": 0.0588
   },
   {
     "id": "stellar",
     "symbol": "xlm",
-    "price": 0.120359,
+    "price": 0.120141,
     "rank": 20,
-    "pct24": -1.19447,
-    "pct7": 3.5876,
-    "pct30": -19.278
+    "pct24": -1.7062,
+    "pct7": 3.5036,
+    "pct30": -18.5416
   },
   {
     "id": "dai",
     "symbol": "dai",
     "price": 1.0,
     "rank": 21,
-    "pct24": 0.0119,
-    "pct7": 0.0105,
-    "pct30": -0.0107
+    "pct24": 0.00421,
+    "pct7": 0.0394,
+    "pct30": -0.0063
   },
   {
     "id": "bitcoin-cash",
     "symbol": "bch",
-    "price": 183.94,
+    "price": 183.65,
     "rank": 22,
-    "pct24": -1.06221,
-    "pct7": -8.7807,
-    "pct30": -22.9031
+    "pct24": -2.10522,
+    "pct7": -8.7225,
+    "pct30": -22.737
   },
   {
     "id": "near",
     "symbol": "near",
-    "price": 2.77,
+    "price": 2.74,
     "rank": 23,
-    "pct24": -1.66972,
-    "pct7": -11.5038,
-    "pct30": -23.752
-  },
-  {
-    "id": "ripple-usd",
-    "symbol": "rlusd",
-    "price": 0.999984,
-    "rank": 24,
-    "pct24": 0.00398,
-    "pct7": 0.0132,
-    "pct30": -0.0096
+    "pct24": -2.45566,
+    "pct7": -12.4832,
+    "pct30": -24.1372
   },
   {
     "id": "tether-gold",
     "symbol": "xaut",
-    "price": 3749.81,
-    "rank": 25,
-    "pct24": -0.21144,
-    "pct7": 2.8258,
-    "pct30": -8.4305
+    "price": 3758.54,
+    "rank": 24,
+    "pct24": -0.11082,
+    "pct7": 2.9478,
+    "pct30": -8.5599
   },
   {
-    "id": "litecoin",
-    "symbol": "ltc",
-    "price": 35.67,
-    "rank": 26,
-    "pct24": 1.79813,
-    "pct7": -11.5612,
-    "pct30": -30.6668
+    "id": "ripple-usd",
+    "symbol": "rlusd",
+    "price": 0.999926,
+    "rank": 25,
+    "pct24": -0.01078,
+    "pct7": 0.0214,
+    "pct30": -0.0116
   },
   {
     "id": "canton-network",
     "symbol": "cc",
-    "price": 0.069125,
+    "price": 0.069143,
+    "rank": 26,
+    "pct24": 0.31612,
+    "pct7": -5.2206,
+    "pct30": -25.3295
+  },
+  {
+    "id": "litecoin",
+    "symbol": "ltc",
+    "price": 35.31,
     "rank": 27,
-    "pct24": -0.12894,
-    "pct7": -4.796,
-    "pct30": -24.7703
+    "pct24": -0.19425,
+    "pct7": -12.4399,
+    "pct30": -31.1524
   },
   {
     "id": "avalanche-2",
     "symbol": "avax",
-    "price": 5.69,
+    "price": 5.7,
     "rank": 28,
-    "pct24": -0.14328,
-    "pct7": -7.1353,
-    "pct30": -32.7507
+    "pct24": -0.20599,
+    "pct7": -7.7267,
+    "pct30": -32.7247
   },
   {
     "id": "global-dollar",
     "symbol": "usdg",
     "price": 1.0,
     "rank": 29,
-    "pct24": -0.00289,
-    "pct7": 0.016,
-    "pct30": 0.0033
+    "pct24": -0.00912,
+    "pct7": 0.0144,
+    "pct30": 0.0008
   },
   {
     "id": "paypal-usd",
     "symbol": "pyusd",
     "price": 1.0,
     "rank": 30,
-    "pct24": -0.00835,
-    "pct7": 0.029,
-    "pct30": -0.0012
+    "pct24": -0.00279,
+    "pct7": 0.0332,
+    "pct30": -0.0007
   },
   {
     "id": "sui",
     "symbol": "sui",
-    "price": 0.593217,
+    "price": 0.591523,
     "rank": 31,
-    "pct24": 0.70786,
-    "pct7": -5.9405,
-    "pct30": -30.0449
+    "pct24": 0.4099,
+    "pct7": -6.9644,
+    "pct30": -29.961
   },
   {
     "id": "ondo-us-dollar-yield",
     "symbol": "usdy",
-    "price": 1.15,
+    "price": 1.16,
     "rank": 32,
-    "pct24": -0.26115,
-    "pct7": 0.1135,
-    "pct30": 0.2994
+    "pct24": 0.101,
+    "pct7": 0.1102,
+    "pct30": 0.2885
   },
   {
     "id": "uniswap",
     "symbol": "uni",
-    "price": 3.87,
+    "price": 3.86,
     "rank": 33,
-    "pct24": 0.71508,
-    "pct7": -13.6176,
-    "pct30": -44.9464
+    "pct24": 0.49875,
+    "pct7": -14.4649,
+    "pct30": -45.5018
   },
   {
     "id": "spiko-amundi-overnight-swap-fund-eur",
     "symbol": "eursafo",
     "price": 1.11,
     "rank": 34,
-    "pct24": -0.09751,
-    "pct7": 0.3395,
-    "pct30": -3.2223
+    "pct24": 0.07648,
+    "pct7": 0.4318,
+    "pct30": -3.1757
   },
   {
     "id": "hashnote-usyc",
@@ -317,29 +317,29 @@
   {
     "id": "the-open-network",
     "symbol": "gram",
-    "price": 0.758118,
+    "price": 0.757025,
     "rank": 36,
-    "pct24": -0.63014,
-    "pct7": -16.2264,
-    "pct30": -30.2257
+    "pct24": -0.8762,
+    "pct7": -17.2106,
+    "pct30": -31.1569
   },
   {
     "id": "hedera-hashgraph",
     "symbol": "hbar",
-    "price": 0.04859403,
+    "price": 0.04794597,
     "rank": 37,
-    "pct24": 2.59734,
-    "pct7": -0.9501,
-    "pct30": -27.8825
+    "pct24": 1.02063,
+    "pct7": -3.5413,
+    "pct30": -27.927
   },
   {
     "id": "usd1-wlfi",
     "symbol": "usd1",
-    "price": 0.999076,
+    "price": 0.999006,
     "rank": 38,
-    "pct24": -0.01502,
-    "pct7": 0.0694,
-    "pct30": 0.073
+    "pct24": -0.00251,
+    "pct7": 0.0767,
+    "pct30": 0.0602
   },
   {
     "id": "blackrock-usd-institutional-digital-liquidity-fund",
@@ -353,290 +353,290 @@
   {
     "id": "shiba-inu",
     "symbol": "shib",
-    "price": 3.29e-06,
+    "price": 3.28e-06,
     "rank": 40,
-    "pct24": -0.30821,
-    "pct7": -5.678,
-    "pct30": -25.9913
+    "pct24": -0.68023,
+    "pct7": -6.5317,
+    "pct30": -26.33
   },
   {
     "id": "crypto-com-chain",
     "symbol": "cro",
-    "price": 0.03560693,
+    "price": 0.03550031,
     "rank": 41,
-    "pct24": 2.23404,
-    "pct7": -0.8575,
-    "pct30": -25.7138
+    "pct24": 2.51789,
+    "pct7": -1.2435,
+    "pct30": -25.2542
   },
   {
     "id": "bittensor",
     "symbol": "tao",
-    "price": 150.71,
+    "price": 149.49,
     "rank": 42,
-    "pct24": 0.98282,
-    "pct7": -12.2182,
-    "pct30": -32.1353
+    "pct24": -0.30978,
+    "pct7": -13.7167,
+    "pct30": -32.9756
   },
   {
     "id": "quant-network",
     "symbol": "qnt",
-    "price": 118.81,
+    "price": 118.67,
     "rank": 43,
-    "pct24": 0.55904,
-    "pct7": -13.1455,
-    "pct30": -37.8883
+    "pct24": -0.72358,
+    "pct7": -13.5871,
+    "pct30": -37.5858
   },
   {
     "id": "okb",
     "symbol": "okb",
-    "price": 81.24,
+    "price": 80.62,
     "rank": 44,
-    "pct24": 0.56999,
-    "pct7": -2.7988,
-    "pct30": -16.5579
-  },
-  {
-    "id": "bitway",
-    "symbol": "btw",
-    "price": 2.34,
-    "rank": 45,
-    "pct24": 26.32441,
-    "pct7": 0.3136,
-    "pct30": 134.6777
+    "pct24": -1.11855,
+    "pct7": -2.4342,
+    "pct30": -16.8844
   },
   {
     "id": "pax-gold",
     "symbol": "paxg",
-    "price": 3743.46,
-    "rank": 46,
-    "pct24": -0.31946,
-    "pct7": 2.6468,
-    "pct30": -8.646
+    "price": 3753.3,
+    "rank": 45,
+    "pct24": -0.17812,
+    "pct7": 2.7571,
+    "pct30": -8.8025
   },
   {
     "id": "united-stables",
     "symbol": "u",
     "price": 1.0,
-    "rank": 47,
-    "pct24": 0.02775,
-    "pct7": 0.1292,
-    "pct30": 0.0455
+    "rank": 46,
+    "pct24": 0.02728,
+    "pct7": 0.1566,
+    "pct30": 0.0429
   },
   {
-    "id": "open-usd",
-    "symbol": "ousd",
-    "price": 0.999451,
-    "rank": 48,
-    "pct24": -0.09169,
-    "pct7": 0.0376,
-    "pct30": -0.0209
+    "id": "bitway",
+    "symbol": "btw",
+    "price": 2.3,
+    "rank": 47,
+    "pct24": 22.27267,
+    "pct7": -2.3857,
+    "pct30": 132.6524
   },
   {
     "id": "pepe",
     "symbol": "pepe",
-    "price": 3.58e-06,
+    "price": 3.59e-06,
+    "rank": 48,
+    "pct24": -2.40741,
+    "pct7": 8.9528,
+    "pct30": -32.9905
+  },
+  {
+    "id": "open-usd",
+    "symbol": "ousd",
+    "price": 0.999705,
     "rank": 49,
-    "pct24": -3.02637,
-    "pct7": 9.6968,
-    "pct30": -33.0261
+    "pct24": -0.04517,
+    "pct7": -0.0998,
+    "pct30": -0.3745
   },
   {
     "id": "falcon-finance",
     "symbol": "usdf",
-    "price": 0.996032,
+    "price": 0.995958,
     "rank": 50,
-    "pct24": 0.01733,
-    "pct7": 0.0932,
-    "pct30": 0.1253
+    "pct24": 0.007,
+    "pct7": 0.102,
+    "pct30": 0.1374
   },
   {
     "id": "aave",
     "symbol": "aave",
-    "price": 91.98,
+    "price": 92.86,
     "rank": 51,
-    "pct24": 4.10589,
-    "pct7": 1.1707,
-    "pct30": -27.416
+    "pct24": 4.61131,
+    "pct7": 0.3717,
+    "pct30": -26.8918
   },
   {
     "id": "usdd",
     "symbol": "usdd",
-    "price": 0.997839,
+    "price": 0.998065,
     "rank": 52,
-    "pct24": -0.18912,
-    "pct7": 0.0035,
-    "pct30": -0.0622
+    "pct24": -0.06639,
+    "pct7": -0.008,
+    "pct30": 0.0486
   },
   {
     "id": "ethena",
     "symbol": "ena",
-    "price": 0.099233,
+    "price": 0.098722,
     "rank": 53,
-    "pct24": -4.06018,
-    "pct7": -0.0481,
-    "pct30": -35.1557
+    "pct24": -4.04478,
+    "pct7": -1.3534,
+    "pct30": -35.9141
   },
   {
     "id": "bfusd",
     "symbol": "bfusd",
-    "price": 0.999,
+    "price": 0.998971,
     "rank": 54,
-    "pct24": -0.0019,
-    "pct7": 0.0634,
-    "pct30": 0.0021
-  },
-  {
-    "id": "memecore",
-    "symbol": "m",
-    "price": 0.545173,
-    "rank": 55,
-    "pct24": -11.15078,
-    "pct7": -25.2817,
-    "pct30": -27.9472
+    "pct24": -0.00476,
+    "pct7": 0.069,
+    "pct30": 0.0163
   },
   {
     "id": "venice-token",
     "symbol": "vvv",
-    "price": 25.19,
-    "rank": 56,
-    "pct24": 8.58707,
-    "pct7": 17.8481,
-    "pct30": 18.1595
+    "price": 25.5,
+    "rank": 55,
+    "pct24": 11.69664,
+    "pct7": 18.6382,
+    "pct30": 17.8815
   },
   {
-    "id": "rain",
-    "symbol": "rain",
-    "price": 0.00166679,
-    "rank": 57,
-    "pct24": -1.55646,
-    "pct7": -14.0931,
-    "pct30": -63.3854
+    "id": "memecore",
+    "symbol": "m",
+    "price": 0.535616,
+    "rank": 56,
+    "pct24": -10.87168,
+    "pct7": -25.1224,
+    "pct30": -27.6245
   },
   {
     "id": "pieverse",
     "symbol": "pieverse",
-    "price": 4.3,
+    "price": 4.31,
+    "rank": 57,
+    "pct24": 3.63494,
+    "pct7": 57.5986,
+    "pct30": 103.9798
+  },
+  {
+    "id": "rain",
+    "symbol": "rain",
+    "price": 0.00163189,
     "rank": 58,
-    "pct24": 3.25216,
-    "pct7": 54.5914,
-    "pct30": 108.2326
+    "pct24": -3.67869,
+    "pct7": -12.9929,
+    "pct30": -64.2944
   },
   {
     "id": "htx-dao",
     "symbol": "htx",
     "price": 1.3e-06,
     "rank": 59,
-    "pct24": 0.25044,
-    "pct7": -5.7827,
-    "pct30": -15.3171
+    "pct24": 0.30446,
+    "pct7": -5.7887,
+    "pct30": -15.2763
   },
   {
     "id": "just",
     "symbol": "jst",
-    "price": 0.142983,
+    "price": 0.14353,
     "rank": 60,
-    "pct24": -2.67055,
-    "pct7": -6.1477,
-    "pct30": -0.9064
+    "pct24": -1.46639,
+    "pct7": -4.7363,
+    "pct30": -0.3226
   },
   {
     "id": "ondo-finance",
     "symbol": "ondo",
-    "price": 0.227979,
+    "price": 0.226573,
     "rank": 61,
-    "pct24": -1.07691,
-    "pct7": -13.7602,
-    "pct30": -38.3634
-  },
-  {
-    "id": "aster-2",
-    "symbol": "aster",
-    "price": 0.397477,
-    "rank": 62,
-    "pct24": 2.08509,
-    "pct7": -1.4468,
-    "pct30": -38.9266
-  },
-  {
-    "id": "sky",
-    "symbol": "sky",
-    "price": 0.04293138,
-    "rank": 63,
-    "pct24": -2.61794,
-    "pct7": -12.4184,
-    "pct30": -29.6893
+    "pct24": -1.66292,
+    "pct7": -14.5142,
+    "pct30": -38.8297
   },
   {
     "id": "usdgo",
     "symbol": "usdgo",
-    "price": 1.0,
+    "price": 0.999959,
+    "rank": 62,
+    "pct24": -0.01038,
+    "pct7": 0.0461,
+    "pct30": -0.0072
+  },
+  {
+    "id": "aster-2",
+    "symbol": "aster",
+    "price": 0.399953,
+    "rank": 63,
+    "pct24": 2.56371,
+    "pct7": -3.3248,
+    "pct30": -39.3575
+  },
+  {
+    "id": "sky",
+    "symbol": "sky",
+    "price": 0.042867,
     "rank": 64,
-    "pct24": 0.01048,
-    "pct7": 0.0605,
-    "pct30": 0.003
+    "pct24": -3.38993,
+    "pct7": -14.2396,
+    "pct30": -30.4491
   },
   {
     "id": "polkadot",
     "symbol": "dot",
-    "price": 0.545189,
+    "price": 0.539189,
     "rank": 65,
-    "pct24": 4.98213,
-    "pct7": -14.5803,
-    "pct30": -36.3207
+    "pct24": 4.05244,
+    "pct7": -16.2121,
+    "pct30": -36.7582
   },
   {
     "id": "bitget-token",
     "symbol": "bgb",
     "price": 1.3,
     "rank": 66,
-    "pct24": 0.56999,
-    "pct7": -12.3533,
-    "pct30": -25.2124
+    "pct24": 0.50255,
+    "pct7": -11.8126,
+    "pct30": -24.9066
   },
   {
     "id": "morpho",
     "symbol": "morpho",
     "price": 1.27,
     "rank": 67,
-    "pct24": 4.04965,
-    "pct7": -14.0651,
-    "pct30": -37.2185
+    "pct24": 3.99815,
+    "pct7": -15.2286,
+    "pct30": -37.9193
   },
   {
     "id": "internet-computer",
     "symbol": "icp",
-    "price": 1.59,
+    "price": 1.58,
     "rank": 68,
-    "pct24": 1.71055,
-    "pct7": -16.0327,
-    "pct30": -33.9497
+    "pct24": 0.70216,
+    "pct7": -17.4513,
+    "pct30": -34.7272
   },
   {
     "id": "pump-fun",
     "symbol": "pump",
-    "price": 0.0025017,
+    "price": 0.00247104,
     "rank": 69,
-    "pct24": 5.05054,
-    "pct7": -5.7641,
-    "pct30": -30.439
+    "pct24": 3.67812,
+    "pct7": -7.0848,
+    "pct30": -30.344
   },
   {
     "id": "algorand",
     "symbol": "algo",
-    "price": 0.092388,
+    "price": 0.091275,
     "rank": 70,
-    "pct24": -1.46028,
-    "pct7": 7.1378,
-    "pct30": 0.4353
+    "pct24": -4.38105,
+    "pct7": -1.7626,
+    "pct30": -0.5513
   },
   {
     "id": "mantle",
     "symbol": "mnt",
-    "price": 0.249749,
+    "price": 0.249519,
     "rank": 71,
-    "pct24": -0.68487,
-    "pct7": -31.773,
-    "pct30": -44.1896
+    "pct24": -1.83647,
+    "pct7": -32.4535,
+    "pct30": -44.6792
   },
   {
     "id": "superstate-short-duration-us-government-securities-fund-ustb",
@@ -650,253 +650,253 @@
   {
     "id": "worldcoin-wld",
     "symbol": "wld",
-    "price": 0.206777,
+    "price": 0.204719,
     "rank": 73,
-    "pct24": 1.57807,
-    "pct7": -9.9674,
-    "pct30": -35.5225
+    "pct24": 0.49932,
+    "pct7": -12.1909,
+    "pct30": -35.9396
   },
   {
     "id": "gho",
     "symbol": "gho",
-    "price": 0.9996,
+    "price": 0.999564,
     "rank": 74,
-    "pct24": 0.00878,
-    "pct7": 0.1495,
-    "pct30": 0.1565
+    "pct24": 0.01772,
+    "pct7": 0.1639,
+    "pct30": 0.1633
   },
   {
     "id": "ethereum-classic",
     "symbol": "etc",
     "price": 4.62,
     "rank": 75,
-    "pct24": -0.55888,
-    "pct7": -13.6693,
-    "pct30": -32.3627
-  },
-  {
-    "id": "midnight-3",
-    "symbol": "night",
-    "price": 0.04405802,
-    "rank": 76,
-    "pct24": 1.2248,
-    "pct7": -5.1302,
-    "pct30": 1.3072
+    "pct24": -0.6483,
+    "pct7": -13.9741,
+    "pct30": -32.6276
   },
   {
     "id": "gatechain-token",
     "symbol": "gt",
-    "price": 6.2,
-    "rank": 77,
-    "pct24": -2.50286,
-    "pct7": -10.4952,
-    "pct30": -36.3814
+    "price": 6.19,
+    "rank": 76,
+    "pct24": -1.78194,
+    "pct7": -10.1031,
+    "pct30": -36.4309
   },
   {
-    "id": "arbitrum",
-    "symbol": "arb",
-    "price": 0.102092,
-    "rank": 78,
-    "pct24": 0.23025,
-    "pct7": -10.891,
-    "pct30": -38.6268
+    "id": "midnight-3",
+    "symbol": "night",
+    "price": 0.04305601,
+    "rank": 77,
+    "pct24": -2.66105,
+    "pct7": -4.2991,
+    "pct30": -0.4736
   },
   {
     "id": "sofiusd",
     "symbol": "sofid",
-    "price": 0.99947,
+    "price": 0.999361,
+    "rank": 78,
+    "pct24": -0.00728,
+    "pct7": 0.0561,
+    "pct30": 0.0327
+  },
+  {
+    "id": "arbitrum",
+    "symbol": "arb",
+    "price": 0.100492,
     "rank": 79,
-    "pct24": 0.01145,
-    "pct7": 0.0568,
-    "pct30": 0.0179
+    "pct24": -0.3408,
+    "pct7": -13.1136,
+    "pct30": -40.1744
   },
   {
     "id": "kaspa",
     "symbol": "kas",
-    "price": 0.02536349,
+    "price": 0.02503723,
     "rank": 80,
-    "pct24": -2.6717,
-    "pct7": 2.6803,
-    "pct30": -15.8843
+    "pct24": -2.89987,
+    "pct7": 1.7969,
+    "pct30": -16.6391
   },
   {
     "id": "jupiter-exchange-solana",
     "symbol": "jup",
-    "price": 0.202975,
+    "price": 0.200531,
     "rank": 81,
-    "pct24": 2.18665,
-    "pct7": -7.224,
-    "pct30": -19.9339
+    "pct24": 0.90736,
+    "pct7": -8.7139,
+    "pct30": -21.2482
   },
   {
     "id": "polygon-ecosystem-token",
     "symbol": "pol",
-    "price": 0.062971,
+    "price": 0.062277,
     "rank": 82,
-    "pct24": 3.69403,
-    "pct7": -12.7676,
-    "pct30": -28.5681
+    "pct24": 2.92969,
+    "pct7": -13.7251,
+    "pct30": -29.0325
   },
   {
     "id": "kucoin-shares",
     "symbol": "kcs",
-    "price": 4.64,
+    "price": 4.66,
     "rank": 83,
-    "pct24": 0.74671,
-    "pct7": -16.6468,
-    "pct30": -32.4595
+    "pct24": 0.75067,
+    "pct7": -16.188,
+    "pct30": -32.1157
   },
   {
     "id": "render-token",
     "symbol": "render",
-    "price": 1.12,
+    "price": 1.1,
     "rank": 84,
-    "pct24": 5.09764,
-    "pct7": -8.9557,
-    "pct30": -28.841
+    "pct24": 3.24137,
+    "pct7": -11.273,
+    "pct30": -30.4229
   },
   {
     "id": "janus-henderson-anemoy-aaa-clo-fund",
     "symbol": "jaaa",
     "price": 1.06,
     "rank": 85,
-    "pct24": 0.02076,
+    "pct24": 0.0,
     "pct7": 0.1078,
     "pct30": 0.4108
   },
   {
     "id": "pearl-2",
     "symbol": "pearl",
-    "price": 1.45,
+    "price": 1.47,
     "rank": 86,
-    "pct24": 4.98051,
-    "pct7": 0.9269,
-    "pct30": -12.9158
+    "pct24": 6.89313,
+    "pct7": -0.0816,
+    "pct30": -11.3386
   },
   {
     "id": "pi-network",
     "symbol": "pi",
-    "price": 0.0488819,
+    "price": 0.04899045,
     "rank": 87,
-    "pct24": 0.88617,
-    "pct7": 3.0006,
-    "pct30": -31.6998
+    "pct24": 1.05343,
+    "pct7": 2.872,
+    "pct30": -30.8681
   },
   {
     "id": "cosmos",
     "symbol": "atom",
-    "price": 1.014,
+    "price": 1.003,
     "rank": 88,
-    "pct24": 0.76176,
-    "pct7": -9.7152,
-    "pct30": -26.713
+    "pct24": -0.16605,
+    "pct7": -9.9088,
+    "pct30": -27.5509
   },
   {
     "id": "nexo",
     "symbol": "nexo",
-    "price": 0.537971,
+    "price": 0.541606,
     "rank": 89,
-    "pct24": 1.28973,
-    "pct7": -8.2585,
-    "pct30": -25.5853
+    "pct24": 1.64159,
+    "pct7": -7.7352,
+    "pct30": -24.99
   },
   {
     "id": "usual-usd",
     "symbol": "usd0",
-    "price": 0.998624,
+    "price": 0.998638,
     "rank": 90,
-    "pct24": 0.02321,
-    "pct7": -0.0127,
-    "pct30": 0.0764
-  },
-  {
-    "id": "injective-protocol",
-    "symbol": "inj",
-    "price": 5.28,
-    "rank": 91,
-    "pct24": 2.79347,
-    "pct7": -11.0665,
-    "pct30": -34.6351
-  },
-  {
-    "id": "euro-coin",
-    "symbol": "eurc",
-    "price": 1.085,
-    "rank": 92,
-    "pct24": -0.10967,
-    "pct7": 0.321,
-    "pct30": -3.4117
+    "pct24": 0.02786,
+    "pct7": -0.0056,
+    "pct30": 0.0844
   },
   {
     "id": "beldex",
     "symbol": "bdx",
-    "price": 0.065431,
+    "price": 0.067036,
+    "rank": 91,
+    "pct24": -3.86898,
+    "pct7": 2.1419,
+    "pct30": -8.0354
+  },
+  {
+    "id": "injective-protocol",
+    "symbol": "inj",
+    "price": 5.19,
+    "rank": 92,
+    "pct24": 1.11534,
+    "pct7": -13.1502,
+    "pct30": -34.5984
+  },
+  {
+    "id": "euro-coin",
+    "symbol": "eurc",
+    "price": 1.087,
     "rank": 93,
-    "pct24": -5.95629,
-    "pct7": 0.6989,
-    "pct30": -8.8113
+    "pct24": 0.0401,
+    "pct7": 0.4581,
+    "pct30": -3.3763
   },
   {
     "id": "lighter",
     "symbol": "lit",
-    "price": 2.0,
+    "price": 1.99,
     "rank": 94,
-    "pct24": 11.34544,
-    "pct7": -19.8122,
-    "pct30": -36.4832
+    "pct24": 11.855,
+    "pct7": -18.9443,
+    "pct30": -37.7437
   },
   {
     "id": "true-usd",
     "symbol": "tusd",
-    "price": 0.999112,
+    "price": 0.998824,
     "rank": 95,
-    "pct24": -0.01326,
-    "pct7": 0.1301,
-    "pct30": -0.0226
+    "pct24": -0.04585,
+    "pct7": 0.1038,
+    "pct30": 0.0681
+  },
+  {
+    "id": "bianrensheng",
+    "symbol": "币安人生",
+    "price": 0.493495,
+    "rank": 96,
+    "pct24": 1.47772,
+    "pct7": 10.4982,
+    "pct30": -1.2281
   },
   {
     "id": "eutbl",
     "symbol": "eutbl",
     "price": 1.16,
-    "rank": 96,
-    "pct24": -0.09784,
-    "pct7": 0.2927,
-    "pct30": -3.2559
+    "rank": 97,
+    "pct24": 0.07616,
+    "pct7": 0.4253,
+    "pct30": -3.2094
   },
   {
     "id": "xdce-crowd-sale",
     "symbol": "xdc",
-    "price": 0.02450611,
-    "rank": 97,
-    "pct24": 0.84157,
-    "pct7": -2.1051,
-    "pct30": -22.7433
-  },
-  {
-    "id": "bianrensheng",
-    "symbol": "币安人生",
-    "price": 0.487981,
+    "price": 0.02428469,
     "rank": 98,
-    "pct24": 0.95815,
-    "pct7": 8.9165,
-    "pct30": -1.1404
+    "pct24": 1.36613,
+    "pct7": -1.3793,
+    "pct30": -21.6579
   },
   {
     "id": "layerzero",
     "symbol": "zro",
-    "price": 0.698434,
+    "price": 0.685589,
     "rank": 99,
-    "pct24": 3.90072,
-    "pct7": -25.7454,
-    "pct30": -53.1951
+    "pct24": 4.44953,
+    "pct7": -27.3866,
+    "pct30": -54.4804
   },
   {
     "id": "pancakeswap-token",
     "symbol": "cake",
     "price": 1.34,
     "rank": 100,
-    "pct24": 0.68626,
-    "pct7": -8.5752,
-    "pct30": -28.0328
+    "pct24": 0.76415,
+    "pct7": -8.1535,
+    "pct30": -27.7729
   }
 ]
