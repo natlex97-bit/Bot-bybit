@@ -23,34 +23,12 @@
       "bybit_qty": 3246.0,
       "bybit_order_id": "7938fa3d-6212-414a-8971-36e1c423febb",
       "executed_on": "bybit-demo"
-    },
-    {
-      "id": "near",
-      "symbol": "near",
-      "side": "short",
-      "market": "futures",
-      "leverage": 3,
-      "margin_usd": 500.0,
-      "notional_usd": 1500.0,
-      "size_usd": 500.0,
-      "entry_price": 2.1,
-      "entry_time": "2026-12-28 11:13 UTC",
-      "entry_time_iso": "2026-12-28T11:13:38.901899+00:00",
-      "stop": 2.184,
-      "target": 2.037,
-      "liquidation_price": 2.73,
-      "rsi_at_entry": 28.3,
-      "entry_reason": "short futures 3x 7d -7.4%, 30d -30.3%, 24h -5.5%, RSI 28, tendencia a la baja",
-      "bybit_symbol": "NEARUSDT",
-      "bybit_qty": 714.2,
-      "bybit_order_id": "95e202a5-f823-4571-869a-8a086d4c6b75",
-      "executed_on": "bybit-demo"
     }
   ],
-  "realized_pnl": 0,
+  "realized_pnl": -114.28571428571406,
   "stats": {
-    "closed": 0,
-    "losses": 0,
+    "closed": 1,
+    "losses": 1,
     "wins": 0
   }
 }
