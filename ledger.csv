@@ -1,2 +1,3 @@
 opened_at,closed_at,coin_id,symbol,side,market,leverage,margin_usd,notional_usd,entry_price,exit_price,pnl_usd,pnl_pct_on_margin,price_move_pct,duration_min,result,exit_reason
 2026-12-28 11:13 UTC,2026-12-29 03:58 UTC,near,near,short,futures,3,500.0,1500.0,2.1,2.26,-114.29,-22.86,7.62,1004.4,loss,stop-loss +4% en contra (futuros 3x)
+2026-12-28 11:13 UTC,2026-12-30 08:03 UTC,memecore,m,short,futures,3,500.0,1500.0,0.462043,0.543464,-264.33,-52.87,17.62,2689.6,loss,stop-loss +4% en contra (futuros 3x)

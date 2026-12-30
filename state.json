@@ -1,34 +1,11 @@
 {
   "capital_start": 10000.0,
   "cooldowns": {},
-  "open_positions": [
-    {
-      "id": "memecore",
-      "symbol": "m",
-      "side": "short",
-      "market": "futures",
-      "leverage": 3,
-      "margin_usd": 500.0,
-      "notional_usd": 1500.0,
-      "size_usd": 500.0,
-      "entry_price": 0.462043,
-      "entry_time": "2026-12-28 11:13 UTC",
-      "entry_time_iso": "2026-12-28T11:13:38.901899+00:00",
-      "stop": 0.48052472,
-      "target": 0.44818171,
-      "liquidation_price": 0.6006559,
-      "rsi_at_entry": 32.6,
-      "entry_reason": "short futures 3x 7d -17.1%, 30d -41.0%, 24h -5.6%, RSI 33, tendencia a la baja",
-      "bybit_symbol": "MUSDT",
-      "bybit_qty": 3246.0,
-      "bybit_order_id": "7938fa3d-6212-414a-8971-36e1c423febb",
-      "executed_on": "bybit-demo"
-    }
-  ],
-  "realized_pnl": -114.28571428571406,
+  "open_positions": [],
+  "realized_pnl": -378.61500831246036,
   "stats": {
-    "closed": 1,
-    "losses": 1,
+    "closed": 2,
+    "losses": 2,
     "wins": 0
   }
 }
